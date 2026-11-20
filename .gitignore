@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# SQLite database files (auto-generated, contain user data)
+server/*.db
+server/*.db-wal
+server/*.db-shm
+
+# Environment
+.env
+.env.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
